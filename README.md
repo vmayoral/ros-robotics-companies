@@ -187,6 +187,7 @@ A public list of companies that are known to use the Robot Operating System (ROS
 | [Diligent Robotics](http://diligentrobots.com/) | Create collaborative robots that can learn from humans and have social intelligence, mobile manipulation, and human-guided learning capabilities. Moxi, a hospital robot assistant that assists clinical employees with administrative work, is the company's first product. The robot uses machine learning for object recognition and grasping, as well as navigation software based on ROS [^109]. | 2017 |
 | [DIMAAG-AI](https://dimaag-ai.com/) | Help businesses deploy self-healing AI solutions to transform the way they operate to improve efficiency, quality, and revenue. Hiring ROS engineers ([Autonomous vehicle software engineering lead](https://delivers.ai/jobs.html)). | 2018 | 
 | [DJI](enterprise.dji.com/) | Create and produce drone and camera technology for both professional and leisure use. Their aerial and camera stabilization devices completely alter how cameras are placed and moved. ROS packages for DJI onboard SDK (see [`Onboard-SDK-ROS`](https://github.com/dji-sdk/Onboard-SDK-ROS))[^108]. | 2006 |
+| [DoorDash](https://about.doordash.com/en-us) | DoorDash Air uses ROS 2 middleware for Jetson targets[^381] and ROS/ROS 2 for autonomous navigation, obstacle avoidance and payload management[^382]. | 2013 |
 | [Doosan](https://www.doosan.com/en) | Build power plants and industrial facilities, machine tools and automation systems, engines, bridges and construction equipment.  ROS Drivers for communicating with Doosan robots (see [`doosan-robotics`](https://github.com/doosan-robotics)). | 2012 | 
 | [Dorabot](https://www.dorabot.com/) | Utilize cutting-edge robotics and AI, such as computer vision, motion planning, mobility, and deep learning, to create automated warehouse solutions. ROS drivers (see [`dorabot`](https://github.com/dorabot)). | 2015 |
 | [Draper](http://www.draper.com) | Defense and Space Manufacturing R&D company. Using ROS in their engineering efforts[^239] | 1932 |
@@ -1363,3 +1364,5 @@ ros2-embarks-on-a-mission-to-the-bottom-of-lake-tahoe/17139/1
 [^378]: https://www.therobotreport.com/rockwell-automation-acquiring-amr-developer-clearpath-robotics/
 [^379]: https://roscon.ros.org/2023/
 [^380]: https://otto-project.golf/
+[^381]: https://job-boards.greenhouse.io/doordashusa/jobs/8046909
+[^382]: https://job-boards.greenhouse.io/doordashusa/jobs/6682078
